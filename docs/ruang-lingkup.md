@@ -39,6 +39,8 @@ Beberapa fitur berikut belum direncanakan untuk dikembangkan pada rilis pertama:
 1. **Layanan Pengantaran Makanan**  
    Sistem belum menyediakan layanan pengantaran makanan ke lokasi mahasiswa.
 
+   **Alasan pengecualian:** Fitur ini belum menjadi prioritas karena pengembangan KantinKita pada tahap awal lebih difokuskan pada proses pemesanan dan pengambilan makanan secara langsung di kantin. Selain itu, layanan pengantaran membutuhkan pengelolaan kurir dan sistem pengiriman tersendiri.
+
 2. **Integrasi Pembayaran Digital Otomatis**  
    Sistem belum menyediakan integrasi langsung dengan penyedia layanan pembayaran digital atau payment gateway.
 
